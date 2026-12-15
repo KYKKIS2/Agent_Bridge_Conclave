@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "status": "portable_bootstrap_verified_with_documented_limits",
+  "source_commit_tested_in_fresh_local_clone": "cf47076d1799f6ca9d3c1d564d35c35f26f07beb",
+  "source_sha256": {
+    "AGENTS.md": "8203819bb0ba6f097ac7fa2ee1f35982d40786abd198e4ca0cc8215041f5d04c",
+    "docs/setup.md": "4aef2fff05f10262b9689c1027267093d5f0f1c1ff11463f1938df19ce92bdf5",
+    "tools/setup_conclave.py": "df5517238e51e17036ce7a3d171bd10a03ca6163ba36bac51e805e7b9f8a50eb",
+    "tests/test_setup_conclave.py": "8c19854fcf941a27e68df7f5af34e29ac098cb87291ef603cbaaff43f28d24db"
+  },
+  "independent_test_author": true,
+  "setup_contracts": {
+    "platform": "Windows",
+    "python_runtime": "3.11",
+    "methods": 43,
+    "passed": 40,
+    "skipped": 2,
+    "skip_reason": "Windows did not permit creation of fixture symlinks",
+    "expected_failures": 1,
+    "expected_failure_reason": "A noncooperating editor can write after the final snapshot and before atomic replacement; portable os.replace is not compare-and-swap",
+    "unexpected_failures": 0,
+    "errors": 0
+  },
+  "preserved_original_failures": {
+    "initial_additional_refusal_methods": 7,
+    "initial_passed": 4,
+    "initial_failed_methods": 3,
+    "parser_defect_methods_fixed": 2,
+    "unsupported_concurrent_editor_assertion_preserved_as_expected_failure": true,
+    "expected_failure_is_not_counted_as_pass": true
+  },
+  "fresh_clone_actual_cli": {
+    "local_git_clone": true,
+    "tracked_files_unchanged": 54,
+    "fake_config_only": true,
+    "default_read_only_absent_config_not_created": true,
+    "new_config_installation": true,
+    "existing_jsonc_comments_and_unrelated_settings_preserved": true,
+    "exact_original_backup": true,
+    "repeated_install_is_noop": true,
+    "read_only_registration_check": true,
+    "invalid_document_refused_without_modification": true,
+    "real_user_config_changes": 0,
+    "provider_runtime_trials": 0
+  },
+  "additional_checks": {
+    "python_3_10_grammar": true,
+    "python_3_10_runtime_tested": false,
+    "linux_and_macos_runtime_tested": false,
+    "existing_global_registration_read_only_check": true,
+    "existing_global_config_bytes_and_mtime_unchanged": true,
+    "accepted_launcher_campaign_and_reference_sources_unchanged": true
+  },
+  "limits": [
+    "Requires installed OpenCode V2 and Python 3.10+; agy is required only for the Antigravity route",
+    "Each user must complete normal provider sign-in and have the necessary entitlement",
+    "Registration and catalog discovery do not prove every model workload",
+    "Finish other configuration writers before installation; the setup lock only coordinates this installer",
+    "No accounts, authentication, permissions, billing settings, package installations, or services changed"
+  ],
+  "privacy": "No credentials, account/session identifiers, raw transcripts, private config, or machine-specific paths"
+}

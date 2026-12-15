@@ -2,8 +2,9 @@
 
 Current: representative provider routes and the first coordination campaign are
 accepted; the skill has adaptive team size and is globally registered for this
-user. Portable clone-and-ask setup is implemented and its offline contracts are
-verified; distribution/publication checks are in progress. No worker is active.
+user. Portable clone-and-ask setup and its fresh-clone/offline checks are complete.
+No worker is active. The GitHub followup contains the agent checklist, installer,
+tests, and sanitized results; see the latest section for scope and limits.
 Earlier STOP, ACTIVE,
 and pending entries below describe their historical phases, not current orders.
 This publishable memory is sanitized; raw receipts and account details stay local.
@@ -152,3 +153,5 @@ This publishable memory is sanitized; raw receipts and account details stay loca
 - Removed test harness's Python3.11-only enterContext usage to retain Python3.10 source compatibility. Final affected-suite invocation:43methods=40PASS/2Windows symlinkSKIP/1documented expectedFailure, no unexpected errors/failures. This is a fresh setup-only suite, not a new whole-platform/live-provider acceptance. Actual run used Windows/Python3.11; no Linux/macOS/Python3.10 execution claim.
 - Existing58harness/44synthetic-example proofs and accepted source hashes unchanged/not rerun. Read-only check against this user's already-configured global profile succeeds with exact config bytes/mtime retained; output correctly leaves providers_verified=false. No real global install reapplied, sign-in/account/billing change, package install, service restart, or agy/provider-runtime trial.
 - Remaining distribution check: fresh local Git clone of the accepted source commit, actual CLI install/check/no-op/refusal with fake per-user config outside the clone, then sanitized evidence and ordinary GitHub publication. No fresh-clone outcome claimed before that check.
+- Distribution check COMPLETE: fresh independent local Git clone of cf47076d1799f6ca9d3c1d564d35c35f26f07beb, with spaces in its path. Actual installer CLI seven invocations verified absent read-only check, new install, second-install no-op, registered check, existing commented JSONC plus exact backup, repeated no-op, and malformed-input refusal. All54tracked files unchanged; only disposable fake user configuration touched, no credential/provider access. No duplicate provider benchmark or auth trial.
+- Sanitized docs/evidence/2026-12-15-portable-setup.json records exact source identities,40PASS/2SKIP/1expectedFailure and platform limits. Exact-index privacy/link/reference/source validation passes; Python3.10 grammar checked but runtime compatibility not claimed from that alone. Main existing global config was read-only checked, not changed. All native child followups COMPLETE; private originals/logs/receipts remain outside Git.

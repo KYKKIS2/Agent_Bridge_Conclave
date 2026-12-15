@@ -35,7 +35,8 @@ The agent reports missing prerequisites or sign-ins instead of claiming setup
 is complete from registration alone.
 
 [Setup guide and prerequisites](docs/setup.md) ·
-[Global registration/removal](docs/global-use.md)
+[Global registration/removal](docs/global-use.md) ·
+[Dated offline setup checks and limits](docs/evidence/2026-12-15-portable-setup.json)
 
 ## Intended behavior
 
