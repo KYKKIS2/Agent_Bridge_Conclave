@@ -2,7 +2,8 @@
 
 Current: representative provider routes and the first coordination campaign are
 accepted; the skill is project-local with adaptive team size. No agent job is
-active. Read the latest section for publication status. Earlier STOP, ACTIVE,
+active. The initial delivery is published on GitHub `main`; see the latest section.
+Earlier STOP, ACTIVE,
 and pending entries below describe their historical phases, not current orders.
 This publishable memory is sanitized; raw receipts and account details stay local.
 
@@ -119,3 +120,11 @@ This publishable memory is sanitized; raw receipts and account details stay loca
 - Updated final skill successfully loaded again from this project's .opencode/skills/agent-conclave and returned the current adaptive-allocation/advice/repair playbook. It is not globally installed, a second orchestrator, a trained model, hard budget enforcement, or arbitrary-scale/long-duration certification.
 - Working publication guardPASS47files/36local links/8upstreamreferences; accepted launcher/tests and campaign/example identities exact. Source inventory reviewed, raw data/transcripts/session IDs remain private and ignored. Removed unnecessary private offer/screenshot details from public memory. GitHub public repository/admin authority and intended account confirmed using ordinary read-only CLI metadata, no credentials read.
 - Ready for the already-authorized initial commit/push after final staged review. No publication at this entry; no further live benchmark/model calls are pending. Preserve original failures and native outcomes; do not rerun successful campaigns merely for context.
+
+## 15 December 2026 — initial delivery PUBLISHED / verified / complete
+
+- Initial source commit `e1d999c39d92821734b58f16ea4c1da914f06ada` pushed normally to `https://github.com/KYKKIS2/Agent_Bridge_Conclave` on main. GitHub ref and ALL47remote Gitblob identities match the reviewed local index; initial worktree clean. Public GitHub noreply author identity used for privacy, without changing global Git settings.
+- Exact staged verification PASS47files/36local links/8pinned reference blobs; no whitespace errors, all19Python sources syntax-parsed, frozen proof/example/checker hashes exact, no rawUUID/private session identifiers selected. Common-pattern screening plus source review is not an exhaustive secret guarantee. No credential, transcript, account configuration, screenshot, or private capture was published.
+- Delivery contains native OpenCode provider coordination, real limited agy launcher, adaptive team-size/advice/repair skill, offline ownership/recovery/evidence checks, reproducible example and sanitized measured outcomes. Local suite58PASS and example44PASS retained; no further live workers/model calls were made for publication.
+- All agent jobs and followups COMPLETE; no operational service, new account, billing budget, install, or global skill configuration. This final memory closeout changes documentation only; functional/test/benchmark bytes remain the published accepted versions.
+- Use `@agent-conclave` inside an OpenCode session in this checkout for a defined authorized task. It is the first tested version, NOT a trained model, universal speedup, arbitrary-live-concurrency/long-duration certification, or hard spending limiter. Five was only one scenario. Any future campaign should test a new real bottleneck/failure mode rather than repeat accepted runs for context.
