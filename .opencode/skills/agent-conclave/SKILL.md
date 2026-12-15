@@ -1,6 +1,6 @@
 ---
 name: Agent Conclave
-description: Preferred team workflow for authorized nontrivial engineering. Delegate parallel work across OpenCode providers and real agy, seek independent stronger-model advice, preserve main GPT capacity where useful, and verify integration. No fixed team size or second orchestrator.
+description: GPT/Codex-led cross-provider teamwork for authorized engineering. Prefer Antigravity via official agy, GitHub Copilot, and OpenCode free models for useful workers/advisors instead of GPT-only delegation. Verify integration; no fixed team size or second orchestrator.
 ---
 
 # Agent Conclave
@@ -23,6 +23,40 @@ round. Use several independent perspectives when the decision warrants them,
 not an unbounded committee. Measure accepted output, latency, and native usage.
 For routine authorized engineering, prefer applying this workflow when it helps;
 do trivial work directly and respect task-specific restrictions.
+
+## Cross-provider delegation is the default, not an optional extra
+
+The point is for GPT/Codex to **lead models from Antigravity, GitHub Copilot, and
+OpenCode free providers**, not simply multiply its own GPT-plan sessions.
+When an approved substantial task has useful delegable work, prefer suitable
+connected models from that pool and give them real implementation, investigation,
+test, or advisory responsibility. Keep framing, hard decisions, verification,
+and integration with the lead; do not routinely redo the worker's entire task.
+
+| Route | How to use it |
+| --- | --- |
+| Antigravity | Official unmodified `agy` through the native launcher; choose work its allowed tools support, such as scoped investigation, independent advice, or isolated file edits. |
+| GitHub Copilot | Native OpenCode child with a discovered Copilot model for suitable implementation, tests, investigation, or review. |
+| OpenCode free models | Native OpenCode child with a currently available free model for bounded exploration, code, tests, or documentation it can handle. |
+
+These are routing options, not rigid capability tiers. Consider all three and
+choose the useful subset from task fit, availability, permissions, and budget.
+Do not force every provider into every task or send secrets to more providers
+merely for variety. Several independent models can challenge consequential
+decisions; stronger-model advice need not come from the main GPT route.
+
+Select exact discovered provider/model references when the host permits it.
+Omitting a child model may inherit the lead's GPT provider and **does not count
+as selecting another provider**. Check the actual route, not just the model's
+brand: GPT through Copilot is a Copilot route. Respect explicit model choices
+and host restrictions; do not work around a tool that cannot select a route.
+
+Briefly show the provider-to-task allocation and then delegate through the
+existing tools. A GPT-only team is an exception to this preference: explain the
+specific context/capability need, task restriction, unavailable route, or budget
+limit. For tiny/indivisible changes, work directly and say no team was useful.
+Missing sign-in or quota is not permission for paid fallback or account rotation.
+Report which providers actually contributed, not just which were listed.
 
 ## 1. Establish the task boundary
 
@@ -179,6 +213,9 @@ lengthens the full round. One timed task does not establish a general speedup.
 - Finish with the outcome, changes, meaningful verification, remaining limits,
   and any action needed from the user. Distinguish preparation, a bounded
   representative-model proof, and full product acceptance.
+- Include the actual contributing provider routes, or the concrete reason that
+  cross-provider delegation was not useful/available. Provider diversity is a
+  means to useful accepted work, not a score to maximize.
 - Before an authorized commit/push, inspect the complete staged diff, preserve
   third-party licenses/provenance, and exclude all credentials, private state,
   raw transcripts, and local account configuration.

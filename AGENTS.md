@@ -3,6 +3,14 @@
 OpenCode is the manager; the current GPT/Codex lead uses its native provider
 workers and the real official `agy` agent. Do not introduce a second orchestrator.
 
+Cross-provider work is the purpose: for substantial authorized tasks with useful
+delegable parts, prefer Antigravity via official `agy`, GitHub Copilot models,
+and OpenCode free models as the worker/advisor pool. Do not silently default to
+GPT-only children. Choose suitable available routes and report which actually
+contributed; explain a GPT-only exception. Tiny changes can be done directly.
+Respect task restrictions, provider budgets, host permissions, and user choices;
+do not force all providers into every task or run demonstrations during setup.
+
 ## When the user says “set this up”
 
 Read [docs/setup.md](docs/setup.md) and follow its agent checklist. Treat an

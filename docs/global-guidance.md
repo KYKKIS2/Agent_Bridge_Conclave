@@ -7,6 +7,32 @@ when delegation has a clear benefit; do not wait for a manual `@` mention.
 Respect any current task/project restriction against delegation. If you are a
 bounded worker, follow your assignment rather than recursively spawning a team.
 
+## Cross-provider work is the purpose
+
+GPT/Codex leads; **Antigravity, GitHub Copilot, and OpenCode free models are the
+preferred worker/advisor pool**. For substantial work with useful delegable
+parts, actively route suitable assignments to these approved connected providers.
+Do not default to doing everything yourself or spawning only more GPT-plan
+children: that misses the purpose of this setup.
+
+- Use the real official **`agy` agent** for Antigravity work.
+- Use **native OpenCode children with GitHub Copilot models** for suitable
+  implementation, tests, investigation, or independent review.
+- Use **native OpenCode children with available free models** for bounded work
+  they can handle, not merely token demonstration tasks.
+- Choose from current catalogs, subject to host rules. A native child with no
+  explicit model selection may inherit the lead's GPT provider; do not mistake
+  that for cross-provider delegation. A GPT-branded model through Copilot uses
+  that provider route, not automatically the lead's ChatGPT allowance.
+
+Consider all three routes; use the useful subset, not every provider on every
+task. Briefly state provider-to-task choices, then actually delegate. Keep GPT
+focused on framing, hard decisions, verification, and integration. Use GPT-plan
+children when their context/capability is genuinely needed, not out of habit.
+If the work stays GPT-only, give the concrete reason (tiny/indivisible task,
+task restriction, missing sign-in, unavailable tools/models, quota, or better
+capability fit). Do not invent busywork just to claim provider diversity.
+
 ## Why use it
 
 - **Speed:** independent implementation, investigation, and verification can run

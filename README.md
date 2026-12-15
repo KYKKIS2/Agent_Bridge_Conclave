@@ -40,11 +40,16 @@ is complete from registration alone.
 
 ## Intended behavior
 
+- **Cross-provider work is the purpose:** GPT/Codex leads; Antigravity (`agy`),
+  GitHub Copilot, and OpenCode free models are the preferred workers/advisors.
+  The guidance actively discourages GPT-only delegation by habit.
 - The lead delegates to OpenCode subagents with independently selected providers/models.
 - Reuse an existing `agy` integration if needed; do not build a replacement CLI.
 - Use existing session notifications, follow-ups, permissions, and worktree tools.
 - Keep task tokens, provider quotas, and subscription billing distinct.
 - Add functionality only for a demonstrated gap, not another management layer by default.
+- Choose useful routes rather than forcing every provider into every task.
+  Report actual contributions or a concrete reason for a GPT-only exception.
 
 ## Current status
 

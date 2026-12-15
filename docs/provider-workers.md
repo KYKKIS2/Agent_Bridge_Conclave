@@ -57,6 +57,23 @@ model and return through its completion notifications. Follow-ups use the same
 child session. [The agy guide](agy-worker.md) documents the separate native CLI
 invocation and its narrower permissions.
 
+## Preferred allocation: GPT leads, other providers do useful work
+
+The default worker/advisor pool is **Antigravity via official `agy`, GitHub
+Copilot, and OpenCode free models**. On a substantial delegable task, the lead
+should actively assign suitable chunks to connected models from that pool,
+not default to GPT-only children while merely mentioning other providers.
+
+Discover exact models, state the short provider-to-task split, delegate, then
+verify actual outputs. An omitted native child model can inherit the main GPT
+provider; use explicit discovered routing when allowed by the host. Model brand
+is not provider identity: a GPT model served by Copilot follows the Copilot route.
+
+Use the useful subset of providers and explain genuine GPT-only exceptions:
+small/indivisible work, task restrictions, required capability/context, unavailable
+routes/tools, or quota/budget limits. No ceremonial workers, mandatory three-way
+fanout, unapproved paid fallback, or guaranteed main-plan/total-cost savings.
+
 ## Autonomy is scoped
 
 The lead can decompose, delegate, follow up, verify, and integrate without asking

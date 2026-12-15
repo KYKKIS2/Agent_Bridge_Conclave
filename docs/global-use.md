@@ -61,7 +61,9 @@ server restart or new account sign-in is required.
 ## Use
 
 For appropriate authorized engineering tasks, the global preference tells GPT
-leads to consider and load the skill without waiting for a manual mention.
+leads to load the skill without waiting for a manual mention and actively prefer
+Antigravity (`agy`), GitHub Copilot, and OpenCode free models for useful workers
+and advisors. GPT-only delegation by habit is not the intended workflow.
 Explicit use still works anywhere it is permitted:
 
 ```text
@@ -77,6 +79,8 @@ allowances. Do not equate lower main-plan work with lower total cost.
 [Dated registration evidence](evidence/2026-12-15-global-registration.json)
 records discovery from an unrelated directory and the additive configuration
 checks, without publishing machine-specific paths or configuration.
+The [cross-provider preference followup](evidence/2026-12-15-cross-provider-guidance.json)
+records the stronger routing guidance and its updated instruction identities.
 
 ## Remove
 

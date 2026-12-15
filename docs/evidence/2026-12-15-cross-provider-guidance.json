@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "status": "cross_provider_preference_installed_and_observed",
+  "purpose": "GPT/Codex leads useful workers and advisors through Antigravity, GitHub Copilot, and OpenCode free-model routes instead of defaulting to GPT-only delegation",
+  "current_instruction_sha256": {
+    ".opencode/skills/agent-conclave/SKILL.md": "0891fd6c3efecda6be48b0cb7e6c10021344a8f25139a7722f6fd07d8bb35359",
+    "docs/global-guidance.md": "d3bae8773e90ca0b943aba41ca65193fba0d7473ab5595ba6283ea5e83d19de9",
+    "AGENTS.md": "f7a3ea10123843e57e2e170054f1749c826a16187370b9c819863cdfa94acb97"
+  },
+  "verification": {
+    "native_discovery_from_unrelated_directory": true,
+    "matching_skills": 1,
+    "canonical_skill_source": true,
+    "updated_skill_advertisement_observed": true,
+    "cross_provider_default_present_in_native_skill_content": true,
+    "configured_global_guidance_targets_updated_file": true,
+    "host_skill_and_instruction_updates_observed": true,
+    "global_config_bytes_and_mtime_unchanged": true,
+    "installer_tests_and_runtime_sources_unchanged": true,
+    "new_provider_runtime_trials": 0
+  },
+  "policy": {
+    "prefer_actual_cross_provider_assignments": true,
+    "explain_gpt_only_exception": true,
+    "report_actual_contributing_routes": true,
+    "distinguish_child_inheritance_from_cross_provider_selection": true,
+    "require_all_three_providers_per_task": false,
+    "fixed_worker_count": false,
+    "override_host_task_budget_or_permissions": false
+  },
+  "limits": [
+    "Instructional preference, not a mechanical router or proof every future model will obey",
+    "Choose useful connected providers within the authorized task and budget; do trivial work directly",
+    "No new model workload or general speed, usage, or cost improvement demonstrated by this wording update",
+    "Earlier dated evidence retains its original source hashes; these are the updated instruction identities"
+  ],
+  "privacy": "No credentials, provider accounts, session identifiers, private paths, or raw API responses"
+}
