@@ -1,9 +1,9 @@
 # Agent Bridge Conclave — project memory
 
 Current: representative provider routes and the first coordination campaign are
-accepted; the skill has adaptive team size and is now globally registered for
-this user's OpenCode profile. No agent job is
-active. The initial delivery is published on GitHub `main`; see the latest section.
+accepted; the skill has adaptive team size and is globally registered for this
+user. Portable clone-and-ask setup is implemented and its offline contracts are
+verified; distribution/publication checks are in progress. No worker is active.
 Earlier STOP, ACTIVE,
 and pending entries below describe their historical phases, not current orders.
 This publishable memory is sanitized; raw receipts and account details stay local.
@@ -141,3 +141,14 @@ This publishable memory is sanitized; raw receipts and account details stay loca
 - Final private verification PASS: only skills/instructions added; every pre-existing setting retained; exactly1canonical skill discovered outside the repo; advertisement not disabled; motivation present; no globalAGENTS created. GuidanceSHA260c1c2e...8faf and skillSHA61336d4a...688c recorded in sanitized global-registration evidence. Native autoinvoke field is omitted/default, not falsely reported as an explicit true value.
 - One local inline Python verification helper failed at CreateProcess resolving the PowerShell opencode command name AFTER config checks; no API/model call occurred from that failed subprocess. Original failure note retained privately; final supported PowerShell helper completed successfully without reapplying configuration or retrying any worker. No extra inference tests, service restarts or authentication changes.
 - Global registration and motivation are COMPLETE. Private exact config preimage/intent/discovery/acceptance stay outside Git; portable guidance, setup/removal docs, and sanitized evidence are included in the repository followup. The unchanged58harness tests/44benchmark acceptance remain valid; no implementation/test/benchmark code changed for this setup.
+
+## 15 December 2026 — portable clone-and-ask bootstrap implemented
+
+- User asks that anyone cloning the GitHub repo can ask their agent to set it up, then complete their own provider logins. Scope includes a portable agent-guided setup path, not copying the maintainer's credentials or implying a clone inherits connected accounts.
+- Added root AGENTS.md directing explicit setup requests to docs/setup.md. README provides clone/open/tell-agent instructions. Docs separate prerequisite installation, additive global registration, normal user-visible sign-in, metadata discovery, and authorized first task. Missing prerequisites/access remain explicit; no purchases, overages, provider proxies, permission overrides, or automatic benchmark.
+- New stdlib-only tools/setup_conclave.py: default read-only check, explicit --install, actual checkout paths, JSONC comments/BOM/trailing commas preserved, unrelated fields and existing entry order retained, idempotent no-op, exclusive exact-byte private backups, input rechecks and cooperative setup lock. Refuses ambiguous filenames, malformed/duplicate-key/type errors, missing assets and config symlinks. No global AGENTS created; no provider/auth/billing/model setting edits or credential reads.
+- One native child authored independent tests only; lead implemented installer/docs and reviewed results. Original36methods:34PASS/2Windows symlink-creationSKIP. Seven extra refusal/interleaving cases initially4PASS/3failedmethods. Two exposed genuine empty-comma JSONC normalization defects; original source/tests saved privately and lead fixed the parser narrowly.
+- Third adversarial failure writes from a noncooperating editor inside os.replace after the last snapshot. Portable atomic replacement is not atomic compare-and-swap; source never promised a lock against arbitrary external writers. Same reviewer confirmed the boundary. Exact failing assertion retained as one explicit expectedFailure, NEVER counted as PASS; docs tell users to finish/close other config writers. No repeated-snapshot fake fix or destructive rollback added.
+- Removed test harness's Python3.11-only enterContext usage to retain Python3.10 source compatibility. Final affected-suite invocation:43methods=40PASS/2Windows symlinkSKIP/1documented expectedFailure, no unexpected errors/failures. This is a fresh setup-only suite, not a new whole-platform/live-provider acceptance. Actual run used Windows/Python3.11; no Linux/macOS/Python3.10 execution claim.
+- Existing58harness/44synthetic-example proofs and accepted source hashes unchanged/not rerun. Read-only check against this user's already-configured global profile succeeds with exact config bytes/mtime retained; output correctly leaves providers_verified=false. No real global install reapplied, sign-in/account/billing change, package install, service restart, or agy/provider-runtime trial.
+- Remaining distribution check: fresh local Git clone of the accepted source commit, actual CLI install/check/no-op/refusal with fake per-user config outside the clone, then sanitized evidence and ordinary GitHub publication. No fresh-clone outcome claimed before that check.

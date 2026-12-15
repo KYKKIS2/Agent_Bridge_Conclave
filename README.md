@@ -12,6 +12,31 @@ uses the real `agy` agent through its official headless interface, not a raw
 model proxy or a replacement for its runtime. OpenCode's ordinary Google API-key
 connection is not the same thing as an Antigravity subscription.
 
+## Clone, open OpenCode, and ask for setup
+
+```text
+git clone https://github.com/KYKKIS2/Agent_Bridge_Conclave.git
+cd Agent_Bridge_Conclave
+opencode
+```
+
+Then tell your agent:
+
+> Set this up globally for me. Follow AGENTS.md and docs/setup.md, preserve my
+> existing settings, guide me through provider sign-in, and verify readiness
+> without purchases or model benchmarks.
+
+The repository includes an agent setup checklist and a dependency-free,
+idempotent registration command. With **OpenCode V2, Python 3.10+, and the
+official `agy` CLI** already installed, you only need normal sign-in to the
+provider accounts you choose. Cloning does not include anyone else's credentials
+or grant model entitlements.
+The agent reports missing prerequisites or sign-ins instead of claiming setup
+is complete from registration alone.
+
+[Setup guide and prerequisites](docs/setup.md) ·
+[Global registration/removal](docs/global-use.md)
+
 ## Intended behavior
 
 - The lead delegates to OpenCode subagents with independently selected providers/models.
@@ -22,7 +47,8 @@ connection is not the same thing as an Antigravity subscription.
 
 ## Current status
 
-**All three representative worker routes verified:** real `agy`, a native
+**Dated maintainer validation, not inherited by a fresh clone:** all three
+representative worker routes verified: real `agy`, a native
 Copilot-backed OpenCode child, and an OpenCode free-model child. Each passed
 file/tool use and same-conversation continuation checks. The project-local
 **Agent Conclave** skill coordinates these existing tools.
@@ -37,9 +63,9 @@ appropriate use, see [global OpenCode registration](docs/global-use.md).
 The [guidance](docs/global-guidance.md) explains parallel speed, independent model
 advice, and potential main-GPT-plan efficiency without promising lower total cost.
 
-No standalone Codex CLI, provider proxy, plugin installation, or global
-configuration change was needed. These are bounded proofs, not certification
-of every model or unlimited autonomous operation.
+No standalone Codex CLI, provider proxy, or plugin installation was needed.
+Global availability uses additive OpenCode configuration. These are bounded
+proofs, not certification of every model or unlimited autonomous operation.
 
 **First coordination campaign completed:** a single-worker baseline versus five
 managed jobs, including stronger-model advice, independent checks, and a verified

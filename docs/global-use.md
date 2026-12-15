@@ -6,6 +6,19 @@ needed.
 
 ## Registration
 
+For an agent-guided fresh install, follow [the setup checklist](setup.md).
+The portable command preserves JSONC comments and existing entries:
+
+```text
+opencode debug paths config
+python tools/setup_conclave.py --install --config-dir "<reported directory>"
+```
+
+The command registers only the skill/guidance; provider sign-in and native
+discovery are separate, user-visible steps.
+
+### Manual equivalent
+
 Add these two entries to the existing global `opencode.json(c)`, preserving all
 other fields and existing array entries:
 

@@ -6,6 +6,10 @@ through its official CLI. No additional orchestrator was installed.
 
 ## Runtime observations — 15 December 2026
 
+These observations describe the maintainer's tested routes. A new clone needs
+its own [agent-guided setup and normal sign-in](setup.md); it does not inherit
+those accounts or runtime acceptance.
+
 | Route | Representative tested | Observed outcome |
 | --- | --- | --- |
 | Real Antigravity agent | `gemini-4-hydrogen-low` through installed `agy 1.5.31` | Native file read, exact conversation continuation called by an OpenCode GPT/Codex child, and correct native file write. |
