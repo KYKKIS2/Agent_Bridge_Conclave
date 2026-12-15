@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "status": "verified",
+  "scope": "Current user's OpenCode profile on the configured machine",
+  "registration": "Global skills source points to the canonical checkout; no copied skill",
+  "global_fields_added": ["skills", "instructions"],
+  "preexisting_settings_preserved": true,
+  "unrelated_location_discovery": {
+    "before_matching_skills": 0,
+    "after_matching_skills": 1,
+    "canonical_source_verified": true,
+    "advertisement_not_disabled": true
+  },
+  "global_guidance": {
+    "configured_as_additive_instruction": true,
+    "host_instruction_update_observed": true,
+    "encourages_appropriate_use_without_manual_mention": true,
+    "reasons": [
+      "Parallel independent work can reduce critical-path latency",
+      "Independent models can improve reasoning and expose assumptions",
+      "Approved non-OpenAI workers can offload work from the main GPT plan",
+      "Verification and same-child followups improve integration discipline"
+    ],
+    "does_not_promise_speed_or_usage_savings": true
+  },
+  "source_sha256_at_verification": {
+    ".opencode/skills/agent-conclave/SKILL.md": "61336d4a3f73080796a35ce56cf3d0f23f713e2696ca41e2bc4d4fe7e701688c",
+    "docs/global-guidance.md": "260c1c2e014de1ddebffb100e58b553754a4d29ae953487b94c11f59e0ab8faf"
+  },
+  "global_AGENTS_not_created": true,
+  "existing_CLAUDE_fallback_not_replaced": true,
+  "provider_auth_permission_billing_model_changes": false,
+  "additional_worker_inference_calls": 0,
+  "service_restarts": 0,
+  "limits": [
+    "Guidance encourages model behavior; it does not mechanically force every invocation",
+    "Provider access and permissions remain location-specific",
+    "Keep the registered checkout in place or update the local paths",
+    "Main GPT allowance savings are conditional, not demonstrated by this registration check"
+  ],
+  "privacy": "No machine-specific config paths, account or session identifiers, credentials, or raw API responses"
+}

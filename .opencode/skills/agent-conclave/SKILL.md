@@ -1,6 +1,6 @@
 ---
 name: Agent Conclave
-description: Coordinate explicitly authorized autonomous work across connected OpenCode provider models and the real Antigravity agy agent. Use for multi-agent delegation, parallel workers, follow-ups, independent review, and verified integration without a second orchestrator.
+description: Preferred team workflow for authorized nontrivial engineering. Delegate parallel work across OpenCode providers and real agy, seek independent stronger-model advice, preserve main GPT capacity where useful, and verify integration. No fixed team size or second orchestrator.
 ---
 
 # Agent Conclave
@@ -9,6 +9,20 @@ OpenCode is the manager. The current lead stays in this OpenCode session.
 Use native subagents for connected provider models; use the unmodified `agy`
 agent for Antigravity subscription work. Do not launch a standalone Codex CLI,
 replace the agent runtime with raw inference, or add another orchestrator.
+
+## Why actively use this skill
+
+Independent work can finish sooner in parallel; different models can challenge
+assumptions the lead missed; approved non-OpenAI workers can take bounded work
+off the main GPT plan. Keep GPT focused on task framing, hard decisions, and
+verification instead of repeating every worker's implementation.
+
+These are opportunities, not guarantees: OpenAI children still use GPT allowance,
+controllers/context/review have overhead, and extra advisors can lengthen the
+round. Use several independent perspectives when the decision warrants them,
+not an unbounded committee. Measure accepted output, latency, and native usage.
+For routine authorized engineering, prefer applying this workflow when it helps;
+do trivial work directly and respect task-specific restrictions.
 
 ## 1. Establish the task boundary
 
@@ -85,6 +99,9 @@ Read [the native agy invocation guide](../../../docs/agy-worker.md).
 The repository's `tools/agy_worker.py` sends one user message on stdin to the
 unmodified official CLI using its supported headless interface. It does not
 replay OAuth tokens, override the agent system prompt, or emulate its tools.
+When loaded globally in another project, resolve the launcher from this skill's
+actual base directory (three parents up, then `tools/agy_worker.py`) and invoke
+that absolute path. Do not assume the task workspace contains the bridge tools.
 
 Use an exact model from `agy models`, a dedicated workspace, a prompt file, and a
 new private output directory. Default invocation is native plan mode; add

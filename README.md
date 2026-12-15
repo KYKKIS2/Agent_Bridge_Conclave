@@ -32,6 +32,11 @@ file/tool use and same-conversation continuation checks. The project-local
 Delegate independent tasks, verify results, and preserve unrelated work.
 ```
 
+For availability across projects and a short always-on preference encouraging
+appropriate use, see [global OpenCode registration](docs/global-use.md).
+The [guidance](docs/global-guidance.md) explains parallel speed, independent model
+advice, and potential main-GPT-plan efficiency without promising lower total cost.
+
 No standalone Codex CLI, provider proxy, plugin installation, or global
 configuration change was needed. These are bounded proofs, not certification
 of every model or unlimited autonomous operation.

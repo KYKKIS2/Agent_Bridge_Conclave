@@ -43,7 +43,10 @@ Do not commit, push, or deploy unless I explicitly authorize it.
 
 The skill uses native tools; it does not install agents, connect accounts, grant
 permissions, enforce a hard budget, or start a background service on loading.
-It is a project-local skill, not an unannounced global installation.
+The repository supplies a project-local skill. The owner can also
+[register that canonical source globally](global-use.md), together with a small
+preference encouraging appropriate use. Machine-specific global configuration
+and account settings stay outside this repository.
 
 Native provider workers use OpenCode's `subagent` tool with an exact discovered
 model and return through its completion notifications. Follow-ups use the same
