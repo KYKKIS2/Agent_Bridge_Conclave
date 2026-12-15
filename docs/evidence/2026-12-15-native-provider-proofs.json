@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "outcome": "PASS",
+  "scope": "Two representative native OpenCode provider child sessions",
+  "catalog_entries_observed": {
+    "github_copilot": 11,
+    "opencode_chat_models_matching_free": 10
+  },
+  "workers": [
+    {
+      "provider": "github-copilot",
+      "model": "mai-code-2-flash",
+      "native_parent_matches_lead": true,
+      "all_assistant_model_metadata_verified": true,
+      "outcome": "succeeded",
+      "user_turns": 2,
+      "tool_names": ["read", "write"],
+      "artifact_correct": true,
+      "same_child_recall_correct": true,
+      "recall_tool_calls": 0,
+      "native_session_tokens": {
+        "input": 247940,
+        "output": 230,
+        "reasoning": 57,
+        "cache": {"read": 246784, "write": 0}
+      }
+    },
+    {
+      "provider": "opencode",
+      "model": "deepseek-v4.1-flash-free",
+      "native_parent_matches_lead": true,
+      "all_assistant_model_metadata_verified": true,
+      "outcome": "succeeded",
+      "user_turns": 2,
+      "tool_names": ["read", "write"],
+      "artifact_correct": true,
+      "same_child_recall_correct": true,
+      "recall_tool_calls": 0,
+      "native_session_tokens": {
+        "input": 129771,
+        "output": 254,
+        "reasoning": 45,
+        "cache": {"read": 396032, "write": 0}
+      }
+    }
+  ],
+  "usage_scope": "Raw cumulative native session counters. Provider-specific input/cache semantics preserved; not normalized totals or subscription bills.",
+  "not_established": [
+    "Every catalog model works",
+    "Long-running autonomous workload reliability",
+    "Universal normalized account quota scheduling",
+    "Mechanically enforced budgets",
+    "OS-level filesystem isolation"
+  ],
+  "publication_hygiene": "No credentials, account identifiers, session/message identifiers, private paths, fixture identities, or raw transcripts included."
+}

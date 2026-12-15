@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-15",
+  "purpose": "Inert reference snapshots; not installed or integrated",
+  "files": [
+    {
+      "path": "third_party/reference/cli-agent-orchestrator/delegation.py",
+      "repository": "https://github.com/awslabs/cli-agent-orchestrator",
+      "commit": "0a3f403f7f698d5b0195480ef7d1813f0b496edf",
+      "upstream_path": "src/cli_agent_orchestrator/models/delegation.py",
+      "license": "Apache-2.0",
+      "git_blob": "7345b2955653a8f4fe5cfa46add59da29462f42f",
+      "sha256": "454bb7cd8f916274434046249937ef31683bcb27488485219fd687b7790f84db"
+    },
+    {
+      "path": "third_party/reference/cli-agent-orchestrator/LICENSE",
+      "repository": "https://github.com/awslabs/cli-agent-orchestrator",
+      "commit": "0a3f403f7f698d5b0195480ef7d1813f0b496edf",
+      "upstream_path": "LICENSE",
+      "license": "Apache-2.0",
+      "git_blob": "67db8588217f266eb561f75fae738656325deac9",
+      "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b"
+    },
+    {
+      "path": "third_party/reference/cli-agent-orchestrator/NOTICE",
+      "repository": "https://github.com/awslabs/cli-agent-orchestrator",
+      "commit": "0a3f403f7f698d5b0195480ef7d1813f0b496edf",
+      "upstream_path": "NOTICE",
+      "license": "Apache-2.0",
+      "git_blob": "616fc5889451895dbf9768e6787c8308c33bef22",
+      "sha256": "d4290ed64c2edd0fce1d84e3f9dfb2881240fe534def76b8cd29ed6af683e287"
+    },
+    {
+      "path": "third_party/reference/agent-orchestrator/usagelimit.go",
+      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "commit": "0be37c67d9472257536246a8e6c68fa310f236b1",
+      "upstream_path": "backend/pkg/usagelimit/usagelimit.go",
+      "license": "Apache-2.0",
+      "git_blob": "fbfb91df6fdccf60b83b62d3aae725190014d58f",
+      "sha256": "10680af9c4d9c65fc87d5d90bc0faef7e0ab36c3bfe3c5486c7353e5fd789fbe"
+    },
+    {
+      "path": "third_party/reference/agent-orchestrator/usagelimit_test.go",
+      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "commit": "0be37c67d9472257536246a8e6c68fa310f236b1",
+      "upstream_path": "backend/pkg/usagelimit/usagelimit_test.go",
+      "license": "Apache-2.0",
+      "git_blob": "e4433a03bc5e0e083c4265aaecae9804b2243441",
+      "sha256": "ed745c6d4f111005bbd129c5d16e4cafa46a80287a7229889d28a17cf3e871f9"
+    },
+    {
+      "path": "third_party/reference/agent-orchestrator/LICENSE",
+      "repository": "https://github.com/OrchestratorInc/agent-orchestrator",
+      "commit": "0be37c67d9472257536246a8e6c68fa310f236b1",
+      "upstream_path": "LICENSE",
+      "license": "Apache-2.0",
+      "git_blob": "0963902dbd478bcf554d8d16ece3887338520535",
+      "sha256": "1a2219722b7ef58364065e9073a2cb2831891eb147a785742a31431c9cddad1d"
+    },
+    {
+      "path": "third_party/reference/CodexBar/UsagePercent.swift",
+      "repository": "https://github.com/steipete/CodexBar",
+      "commit": "1a9a8cba8b445d351b10a263bbe7317e8b0cd486",
+      "upstream_path": "Sources/CodexBarCore/UsagePercent.swift",
+      "license": "MIT",
+      "git_blob": "c34efd1fa124ce8d9bd0e339f5df5f1241b443fa",
+      "sha256": "7def4835cd63444d90b034d6a28947f7a5c2bfd694022ee98437f022aa815f96"
+    },
+    {
+      "path": "third_party/reference/CodexBar/LICENSE",
+      "repository": "https://github.com/steipete/CodexBar",
+      "commit": "1a9a8cba8b445d351b10a263bbe7317e8b0cd486",
+      "upstream_path": "LICENSE",
+      "license": "MIT",
+      "git_blob": "0ae0cb57d8c6c1417f796b39fc0d6a7f2f7c5c39",
+      "sha256": "14293556b79940745123d0160c71d27ed0e9fe9b8a848093f3ed78f4853caafe"
+    }
+  ]
+}

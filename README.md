@@ -1,0 +1,79 @@
+# Agent Bridge Conclave
+
+An OpenCode-led team of coding agents using the owner's existing model subscriptions.
+
+**OpenCode is the agent manager; the current GPT/Codex model remains the lead.**
+Use OpenCode's existing cross-provider subagents before adding another orchestrator.
+The requested access is ChatGPT, GitHub Copilot, OpenCode free models, and
+**Antigravity through `agy`, not the legacy `gemini` CLI**.
+
+ChatGPT and Copilot use OpenCode's built-in sign-in integrations. Antigravity
+uses the real `agy` agent through its official headless interface, not a raw
+model proxy or a replacement for its runtime. OpenCode's ordinary Google API-key
+connection is not the same thing as an Antigravity subscription.
+
+## Intended behavior
+
+- The lead delegates to OpenCode subagents with independently selected providers/models.
+- Reuse an existing `agy` integration if needed; do not build a replacement CLI.
+- Use existing session notifications, follow-ups, permissions, and worktree tools.
+- Keep task tokens, provider quotas, and subscription billing distinct.
+- Add functionality only for a demonstrated gap, not another management layer by default.
+
+## Current status
+
+**All three representative worker routes verified:** real `agy`, a native
+Copilot-backed OpenCode child, and an OpenCode free-model child. Each passed
+file/tool use and same-conversation continuation checks. The project-local
+**Agent Conclave** skill coordinates these existing tools.
+
+```text
+@agent-conclave Work on <defined objective> using my approved connected providers.
+Delegate independent tasks, verify results, and preserve unrelated work.
+```
+
+No standalone Codex CLI, provider proxy, plugin installation, or global
+configuration change was needed. These are bounded proofs, not certification
+of every model or unlimited autonomous operation.
+
+**First coordination campaign completed:** a single-worker baseline versus five
+managed jobs, including stronger-model advice, independent checks, and a verified
+same-child repair. Five was a test scenario, **not a team-size cap or default**.
+The skill chooses parallelism from the work, dependencies, risk, and budget.
+
+- [Measured outcomes, limitations, and reusable checks](docs/testing/coordination-results.md)
+- [Coordination campaign and acceptance plan](docs/testing/coordination-campaign.md)
+- [Provider workers and skill usage](docs/provider-workers.md)
+- [Real agy worker invocation](docs/agy-worker.md)
+- [Current assessment: OpenCode first, Antigravity via agy](docs/research/2026-12-15-opencode-native.md)
+- [Earlier project comparison — recommendation superseded](docs/research/2026-12-15-existing-projects.md)
+- [Imported source references and license boundaries](third_party/README.md)
+- [Pinned provenance and hashes](third_party/sources.json)
+- [Project memory](claude.md)
+
+The earlier imported references remain inert and are not required dependencies.
+Private requests, transcripts, account configuration, and credentials are excluded.
+Their licenses are retained independently; no license has yet been selected for
+this project's original implementation.
+
+Verify the reference copies offline:
+
+```powershell
+python tools/verify_references.py
+```
+
+Check source links, skill metadata, accepted launcher hashes, and common secret
+patterns before publication (these checks do not replace manual review):
+
+```powershell
+python tools/verify_project.py
+python tools/verify_project.py --staged
+```
+
+Run the local contract checks and the synthetic final example without making
+provider calls:
+
+```powershell
+python -m unittest discover -s tests -v
+python benchmarks/readingkit/check_example.py
+```

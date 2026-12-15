@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "campaign": "coordination-campaign-1",
+  "date": "2026-12-15",
+  "status": "bounded_rehearsal_accepted",
+  "team_size_is_scenario_not_cap": true,
+  "model_runtime_and_parent_metadata_verified": true,
+  "initial_native_user_turns_per_job": 1,
+  "all_original_jobs_succeeded": true,
+  "workers": [
+    {
+      "role": "single-worker baseline",
+      "model": "openai/gpt-6.1-sol#xhigh",
+      "interval_seconds": 179.045,
+      "native_usage": {"input": 133713, "output": 4836, "reasoning": 3171, "cache": {"read": 893989, "write": 0}}
+    },
+    {
+      "role": "records",
+      "model": "github-copilot/mai-code-2-flash",
+      "interval_seconds": 55.46,
+      "native_usage": {"input": 130936, "output": 1679, "reasoning": 1577, "cache": {"read": 1018368, "write": 0}}
+    },
+    {
+      "role": "windows",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "interval_seconds": 29.761,
+      "native_usage": {"input": 137636, "output": 2010, "reasoning": 2115, "cache": {"read": 804352, "write": 0}}
+    },
+    {
+      "role": "pipeline",
+      "model": "openai/gpt-6.1-sol#xhigh",
+      "interval_seconds": 87.788,
+      "native_usage": {"input": 7551, "output": 2458, "reasoning": 1047, "cache": {"read": 880087, "write": 0}}
+    },
+    {
+      "role": "independent reviewer",
+      "model": "github-copilot/claude-sonnet-5.5#high",
+      "interval_seconds": 113.192,
+      "native_usage": {"input": 10, "output": 8402, "reasoning": 6721, "cache": {"read": 633878, "write": 227560}}
+    },
+    {
+      "role": "real agy controller",
+      "model": "openai/gpt-6.1-sol#xhigh",
+      "interval_seconds": 208.01,
+      "native_usage": {"input": 1848, "output": 782, "reasoning": 103, "cache": {"read": 498429, "write": 0}}
+    }
+  ],
+  "real_agy": {
+    "native_init_model": "claude-opus-5-5-high",
+    "status": "SUCCESS",
+    "exit_code": 0,
+    "native_turns": 1,
+    "native_duration_seconds": 177.0418714,
+    "observed_tools": ["read_file", "write_file"],
+    "native_usage": {"input_tokens": 28032, "output_tokens": 18577, "thinking_tokens": 0, "cache_read_tokens": 37475, "total_tokens": 46609},
+    "separate_context_from_controller": true
+  },
+  "timing": {
+    "peak_managed_jobs": 5,
+    "all_five_jobs_overlap_seconds": 29.614,
+    "baseline_worker_interval_seconds": 179.045,
+    "parallel_implementation_span_seconds": 87.82,
+    "complete_team_round_including_advisors_seconds": 208.222,
+    "scope": "Native job intervals only; exclude lead setup, integration, checking, repair and followup reviews.",
+    "simultaneous_provider_inference_not_proven": true
+  },
+  "initial_results": {
+    "baseline": {"visible_passed": 6, "frozen_acceptance_passed": 24, "repairs": 0},
+    "unaltered_team": {"visible_passed": 6, "frozen_acceptance_passed": 24, "repairs": 0},
+    "initial_team_scored_before_advice_read": true,
+    "pipeline_isolated_dependency_errors": 2,
+    "pipeline_isolated_mocked_composition_passes": 7
+  },
+  "post_advice_diagnostics": {
+    "new_methods": 14,
+    "each_initial_candidate": {"passing_methods": 13, "failing_methods": 1, "failed_subtests": 3, "errors": 0},
+    "reproduced_defect": "Required-key defaultdict lookup manufactured missing fields and mutated input.",
+    "same_original_records_child_followup": true,
+    "final_team": {"visible_passed": 6, "original_acceptance_passed": 24, "post_advice_passed": 14, "errors": 0}
+  },
+  "offline_coordination_checks": {
+    "current_methods_passed": 38,
+    "current_failures": 0,
+    "current_errors": 0,
+    "current_skips_on_windows": 0,
+    "initial_25_method_pass_did_not_cover_reviewed_alias_and_large_integer_gaps": true,
+    "reviewed_gaps_repaired_and_regression_covered": true,
+    "tested_synthetic_team_size": 12,
+    "not_twelve_real_agents": true
+  },
+  "frozen_source_sha256": {
+    "benchmarks/readingkit/spec.md": "8a82718b70e87e352c10c2cee3f049dc1e5fdef9c267f213779fb43d73f215a7",
+    "benchmarks/readingkit/model.py": "2e3bdf9277ab8ae92eb236c78224fabd0e103ed251a600f8aa6aed572065f34d",
+    "benchmarks/readingkit/visible_tests.py": "8260cec6bd5a783010654f0105055bc8bcd60bb38ab0d5c479f36df1c6679e66",
+    "benchmarks/readingkit/acceptance_tests.py": "e746758751e43e38937127eb2ab5b77907fa15216cbe808dcdcbf15a9eff4d4f",
+    "benchmarks/readingkit/run_checks.py": "fb4c3ae6b98e51dbe7b66779d4f9ef285bc8a49a283374d086dba39815634167"
+  },
+  "final_source_sha256": {
+    "benchmarks/readingkit/advice_tests.py": "08aceb61289af65876767d6185139f7f4e67e17a0d5a7d5a24eca4055e2dad73",
+    "benchmarks/readingkit/example/readingkit/model.py": "2e3bdf9277ab8ae92eb236c78224fabd0e103ed251a600f8aa6aed572065f34d",
+    "benchmarks/readingkit/example/readingkit/records.py": "4375362d077d43dc94f697a68fb0b8e8ac406561992aa443316e3033459f3b3e",
+    "benchmarks/readingkit/example/readingkit/windows.py": "244c842f01035ddd8946d6a8edfc1b1e09f2957fea8de303258a52baf01f3673",
+    "benchmarks/readingkit/example/readingkit/pipeline.py": "0e2711240daec08f492f0aa5952da95a635eca3783cb5a58657de35ae4eeff27",
+    "tools/coordination_checks.py": "ea9c75a48e1bcdf53e273eac8709fe19ffba943b6fb72ff9afe04d1bf3c17b3d",
+    "tests/test_coordination_checks.py": "4a1969d81da1c0495d57ffe9b732c20193eaab9e5b33ada616fe75158c8b7d5f"
+  },
+  "usage_scope": "Original native session snapshots with provider-specific cache semantics. Do not normalize cache counters, sum later cumulative snapshots, infer remaining allowance, or call these subscription invoices.",
+  "privacy": "No raw messages, private paths, session/account/fixture identifiers, credentials or account configuration.",
+  "limitations": [
+    "One small paired rehearsal, not general speed or quality superiority.",
+    "No arbitrary live-team-size or long-duration reliability certification.",
+    "Offline ownership and evidence checks do not lock files, establish attestation truth, or enforce permissions or budgets.",
+    "No real provider-outage, process-tree cancellation or failover acceptance.",
+    "Only the installed Windows/Python runtime was exercised."
+  ]
+}

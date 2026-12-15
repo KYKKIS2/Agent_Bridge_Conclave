@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "outcome": "PASS",
+  "scope": "First native agy stage only",
+  "chain": [
+    "Current lead in OpenCode",
+    "OpenCode native GPT/Codex child session",
+    "Unmodified agy native headless agent"
+  ],
+  "runtime": {
+    "agy_version": "1.5.31",
+    "windows_authenticode": "Valid; Google LLC",
+    "binary_sha256": "398ebccb80f95b5f181b8217efaa871d32ef98b4675b1d1188327102325e9c8b",
+    "requested_model": "gemini-4-hydrogen-low",
+    "environment_api_or_vertex_overrides_present": false,
+    "model_catalog_entries_observed": 20,
+    "native_quota_command": "Exit 0; SUCCESS; JSON envelope with text response"
+  },
+  "observations": {
+    "native_read_tool_and_fixture_answer_correct": true,
+    "opencode_child_resumed_exact_native_conversation": true,
+    "continuation_recalled_original_answer_without_tools": true,
+    "native_read_and_write_tools_created_correct_fixture_artifact": true,
+    "edit_tool_paths_matched_declared_fixture_files": true,
+    "workspace_only_expected_files": true,
+    "native_turns": 3,
+    "read_tool_names": ["read_file"],
+    "continuation_tool_names": [],
+    "edit_tool_names": ["read_file", "write_file"]
+  },
+  "native_usage_snapshots": [
+    {"input_tokens": 13357, "output_tokens": 389, "thinking_tokens": 278, "cache_read_tokens": 8896, "total_tokens": 13746},
+    {"input_tokens": 25075, "output_tokens": 462, "thinking_tokens": 301, "cache_read_tokens": 8896, "total_tokens": 25537},
+    {"input_tokens": 42218, "output_tokens": 863, "thinking_tokens": 458, "cache_read_tokens": 28756, "total_tokens": 43081}
+  ],
+  "usage_scope": "Cumulative native conversation snapshots; not independent totals or billed costs.",
+  "offline_launcher_contract_tests": {"passed": 12, "model_calls": 0},
+  "source_sha256": {
+    "tools/agy_worker.py": "b07f448a716bd7bd0eb250a1d32d1b7bd950e1c21c4938b6e46e1c7169ec8bc0",
+    "tests/test_agy_worker.py": "0c1198820f5440c69bbeb4d88a659e570a77ea96963b6a95dbb1d7b5591b8b2f"
+  },
+  "not_established": [
+    "Successful use of every catalog model",
+    "Automatic normalized cross-provider quota scheduling",
+    "OS-level sandbox isolation",
+    "Separate cancellation and process-tree acceptance",
+    "Copilot or OpenCode free-model runtime acceptance",
+    "Google billing or all account entitlement audit"
+  ],
+  "publication_hygiene": "No credentials, account identifiers, native conversation identifiers, fixture identifiers, private paths, or raw transcripts included."
+}

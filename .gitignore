@@ -1,0 +1,21 @@
+# Local agent requests, transcripts, receipts, and workspace state.
+.local/
+.opencode/state/
+.agent-bridge/
+__pycache__/
+*.py[cod]
+
+# Never publish account configuration or captured authentication.
+.env
+.env.*
+!.env.example
+*.har
+*.pem
+*.key
+auth.json
+credentials.json
+stdout.jsonl
+stderr.log
+session-settings.json
+receipt.json
+process.json
