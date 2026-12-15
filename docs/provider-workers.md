@@ -84,6 +84,23 @@ ownership, or a single canonical writer.
 
 ## Usage and limitations
 
+### A limit on one free model need not disable the others
+
+DeepSeek free returned `provider.free-limit` / HTTP 429 in a retained request,
+while the user reported Big Pickle remained usable. The client explicitly
+suggests switching models; current docs also give some free models their own
+daily limits. This does **not** prove independent quotas for every model or
+publish the exact DeepSeek/Big Pickle counter split.
+
+The lead can choose another eligible **already-approved free model**, or run
+useful independent free-model assignments concurrently, within service limits.
+Check actual pricing (Big Pickle has no `-free` suffix), privacy, tools, and
+current availability; preserve partial work and use bounded fallback rather
+than a retry storm. See [the sourced quota/fallback guide](../.opencode/skills/agent-conclave/references/free-model-limits.md).
+Paid Go has shared allowance and must not be treated as another free pool.
+[Dated investigation evidence](evidence/2026-12-15-free-model-limits.json)
+separates the retained error, official statements, and remaining uncertainty.
+
 Native usage records were retained without normalizing different providers'
 cache accounting. Repeated session snapshots are not independent token totals.
 Catalog API-equivalent prices are not evidence of subscription charges.

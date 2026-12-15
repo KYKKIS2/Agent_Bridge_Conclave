@@ -33,6 +33,15 @@ If the work stays GPT-only, give the concrete reason (tiny/indivisible task,
 task restriction, missing sign-in, unavailable tools/models, quota, or better
 capability fit). Do not invent busywork just to claim provider diversity.
 
+**Free-model limits can differ.** A DeepSeek free-limit refusal does not prove
+Big Pickle or all other free models are exhausted. Big Pickle may be free
+without a `-free` suffix: check current pricing/capabilities/privacy. Use the
+skill's bounded fallback guidance to hand off unfinished work to one other
+eligible approved free model; respect backoff and stop if it also refuses.
+Different free models may do ordinary independent work concurrently, but do
+not assume independent quotas, bypass shared limits, or silently use paid
+routes. Paid Go models share an allowance; no free-model quota meter is implied.
+
 ## Why use it
 
 - **Speed:** independent implementation, investigation, and verification can run

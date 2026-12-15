@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "status": "sourced_guidance_updated_exact_quota_topology_unpublished",
+  "retained_request": {
+    "model": "opencode/deepseek-v4.1-flash-free",
+    "projected_error_type": "provider.free-limit",
+    "upstream_error_type": "FreeUsageLimitError",
+    "http_status": 429,
+    "client_message_suggests_switching_models": true,
+    "retry_after_ms_at_original_event": 4261000,
+    "not_a_current_reset_countdown": true,
+    "request_not_reexecuted": true
+  },
+  "big_pickle": {
+    "model": "opencode/big-pickle",
+    "continued_success": "reported by user, not re-tested",
+    "native_catalog_zero_input_output_cache_prices": true,
+    "free_without_free_name_suffix": true,
+    "catalog_is_not_quota_availability_proof": true
+  },
+  "official_findings": {
+    "some_free_models_explicitly_have_own_daily_limits": [
+      "Muse Ember 1.1 Free",
+      "SubQ Savant 1.4 Free"
+    ],
+    "every_free_model_independent_quota": "not established",
+    "deepseek_big_pickle_counter_keys_sizes_resets": "not published in inspected material",
+    "paid_go_models_share_allowance": true,
+    "inspected_native_usage_limits_api_is_free_model_meter": false,
+    "free_models_can_differ_in_privacy_terms": true,
+    "client_source_revision": "dc4ba4223f5798f938e705fb236d14caf71a4e5f"
+  },
+  "instruction_sha256": {
+    ".opencode/skills/agent-conclave/SKILL.md": "4af3bb9d2cdbe7e56131628f3533cbbbd06ead7ee75a72ec291f4421a98db23b",
+    ".opencode/skills/agent-conclave/references/free-model-limits.md": "c992bc21b144bc731d443e10431f60e92a1776e08687b1f6794b570c0c1d7106",
+    "docs/global-guidance.md": "5681debeb7e76d68bb985742fd3928378f5e517306a3cbb4e3a833b25147e50c"
+  },
+  "instruction_checks": {
+    "actual_skill_tool_loaded_updated_body_and_reference": true,
+    "host_global_instruction_update_observed": true,
+    "existing_global_config_source_paths_confirmed": true,
+    "new_unrelated_location_http_skill_discovery_verified": false,
+    "http_discovery_note": "Old test directory no longer existed; a new unrelated location returned no skills despite configured global source. No unrelated service or configuration repair attempted."
+  },
+  "new_inference_requests": 0,
+  "quota_exhaustion_or_parallel_load_experiments": 0,
+  "accounts_permissions_billing_changes": false,
+  "runtime_installer_and_test_sources_changed": false,
+  "sources": [
+    "https://opencode.ai/docs/console/models/#free-models",
+    "https://opencode.ai/docs/models/#free-models",
+    "https://opencode.ai/docs/console/go/#usage-limits",
+    "https://opencode.ai/docs/console/api/models/",
+    "https://github.com/anomalyco/opencode/blob/dc4ba4223f5798f938e705fb236d14caf71a4e5f/packages/core/src/session/to-session-error.ts",
+    "https://opencode.ai/docs/build/api/#tag-usage"
+  ],
+  "privacy": "No credentials, account/session identifiers, raw prompts, or private paths"
+}

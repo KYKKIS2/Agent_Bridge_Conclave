@@ -173,6 +173,21 @@ Free models can have quotas and changing availability. No automatic account
 rotation, quota evasion, billing upgrade, or unapproved paid fallback.
 This skill's instructions are not a mechanically enforced spending limit.
 
+**A free-model refusal is not automatically a provider-wide outage.** A limited
+DeepSeek free model may coexist with a usable `opencode/big-pickle` or another
+approved free model. Select from current zero-priced routes rather than only
+IDs ending in `-free`; do not assume every model has independent quota.
+Read [free-model limits and bounded fallback](references/free-model-limits.md)
+when a worker hits a limit. Honor reset/backoff hints, reconcile any partial
+work, and deliberately hand off the unfinished part to one eligible alternative
+within the task's approved model/privacy/budget pool. If it also reports a free
+limit, stop automatic fallback rather than cycling the catalog.
+
+Ordinary independent work may use different free models concurrently when
+allowed and useful; that does not multiply a shared allowance. Reduce pressure
+on rate-limit signals. Paid Go models share allowance, and free-model privacy
+policies can differ; never infer permission for paid or less-private fallback.
+
 Measure time to an **independently accepted deliverable**, not just the fastest
 worker. Keep implementation, advice, integration, checking, and repair intervals
 distinct. A parallel implementation can finish earlier while mandatory advice

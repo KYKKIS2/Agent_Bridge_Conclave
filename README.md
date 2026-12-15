@@ -81,6 +81,7 @@ The skill chooses parallelism from the work, dependencies, risk, and budget.
 - [Measured outcomes, limitations, and reusable checks](docs/testing/coordination-results.md)
 - [Coordination campaign and acceptance plan](docs/testing/coordination-campaign.md)
 - [Provider workers and skill usage](docs/provider-workers.md)
+- [Free-model quota differences and bounded fallback](.opencode/skills/agent-conclave/references/free-model-limits.md)
 - [Real agy worker invocation](docs/agy-worker.md)
 - [Current assessment: OpenCode first, Antigravity via agy](docs/research/2026-12-15-opencode-native.md)
 - [Earlier project comparison — recommendation superseded](docs/research/2026-12-15-existing-projects.md)
